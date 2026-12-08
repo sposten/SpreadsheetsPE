@@ -504,7 +504,7 @@ For a Structured Table to stay healthy, follow four simple rules:
 > [!TIP]
 > **Prefix every Table name with `tbl`.** Naming your tables `tblOrders`, `tblProducts`, and `tblExpenses` makes formulas autocomplete effortlessly—type `tbl` anywhere in a formula and Excel pops up a neat menu of every table in your workbook.
 
-> **Try It Yourself (4 mins):** Open `code/product_catalog.csv` from this guide's repository (or type 4 rows of `SKU`, `ProductName`, `UnitPrice`, `UnitCost` into a blank sheet). Convert it into an Excel Table (`Ctrl+T` / `Cmd+T`) and name it `tblProducts` (or use **Format → Convert to table** in Google Sheets). Add a fifth column named `UnitProfit`, type `=[@UnitPrice]-[@UnitCost]` in the first data row, press Enter, and watch the entire column populate automatically. Now add a new row at the bottom—watch the formula appear by itself!
+> **Try It Yourself (4 mins):** Open `code/product_catalog.csv` from this guide's repository (or type 4 rows of `SKU`, `ProductName`, `UnitPrice`, `UnitCost` into a blank sheet). Convert it into an Excel Table (`Ctrl+T` / `Cmd+T`) and name it `tblProducts` (Google Sheets: **Format → Convert to table**, though Sheets does not understand Excel's `[@Column]` row syntax, so type `=D2-E2` and drag it down instead). Add a fifth column named `UnitProfit`, type `=[@UnitPrice]-[@UnitCost]` in the first data row, press Enter, and watch the entire column populate automatically. Now add a new row at the bottom—watch the formula appear by itself!
 
 ---
 
