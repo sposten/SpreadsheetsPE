@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="345" viewBox="0 0 760 345" role="img" fill="#0f172a">
+  <defs>
+    <style>
+      text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace; }
+      .title { font-size: 14px; font-weight: 700; fill: #0f172a; }
+      .sub { font-size: 11px; font-weight: 600; fill: #475569; }
+      .lbl { font-size: 11px; font-weight: 600; fill: #0f172a; }
+      .sm { font-size: 10px; fill: #475569; }
+      .cell { font-size: 10.5px; fill: #0f172a; }
+    </style>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb"/>
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#16a34a"/>
+    </marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#d97706"/>
+    </marker>
+    <marker id="arr-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+    </marker>
+
+  </defs>
+  <rect width="760" height="345" fill="#ffffff" rx="8" stroke="#cbd5e1" stroke-width="1"/>
+<text x="20" y="26" class="title">The Right Tool for the Job: GridBuddy &#8594; Excel / Sheets &#8594; Databases</text>
+<text x="20" y="42" class="sm">Being "pro enough" means knowing both how to push spreadsheets far — and when a problem has outgrown them.</text>
+<rect x="20" y="60" width="212" height="224" rx="8" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.6"/>
+<rect x="20" y="60" width="212" height="44" rx="8" fill="#16a34a"/>
+<rect x="20" y="90" width="212" height="14" fill="#16a34a"/>
+<text x="126.0" y="79" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">STAGE 1: GRIDBUDDY</text>
+<text x="126.0" y="95" text-anchor="middle" font-size="10" fill="#f8fafc">Learn &amp; Everyday Math</text>
+<circle cx="33" cy="120.5" r="2.5" fill="#16a34a"/>
+<text x="42" y="124" font-size="10" fill="#0f172a">Zero-stress sandbox (3 sheets, 100x100)</text>
+<circle cx="33" cy="144.5" r="2.5" fill="#16a34a"/>
+<text x="42" y="148" font-size="10" fill="#0f172a">PEMDAS X-Ray &amp; Plain-English bar</text>
+<circle cx="33" cy="168.5" r="2.5" fill="#16a34a"/>
+<text x="42" y="172" font-size="10" fill="#0f172a">42 Math, Geometry &amp; Stats functions</text>
+<circle cx="33" cy="192.5" r="2.5" fill="#16a34a"/>
+<text x="42" y="196" font-size="10" fill="#0f172a">Friendly errors (Can't / 0, Loop!)</text>
+<circle cx="33" cy="216.5" r="2.5" fill="#16a34a"/>
+<text x="42" y="220" font-size="10" fill="#0f172a">Instant SVG charts &amp; CSV export</text>
+<line x1="30" y1="254" x2="222" y2="254" stroke="#16a34a" stroke-opacity="0.35"/>
+<text x="126.0" y="272" text-anchor="middle" font-size="9.5" font-weight="700" fill="#16a34a">Use for: classes, budgets, quick math</text>
+<rect x="274" y="60" width="212" height="224" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<rect x="274" y="60" width="212" height="44" rx="8" fill="#2563eb"/>
+<rect x="274" y="90" width="212" height="14" fill="#2563eb"/>
+<text x="380.0" y="79" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">STAGE 2: EXCEL / SHEETS</text>
+<text x="380.0" y="95" text-anchor="middle" font-size="10" fill="#f8fafc">Power-User Analysis &amp; Models</text>
+<circle cx="287" cy="120.5" r="2.5" fill="#2563eb"/>
+<text x="296" y="124" font-size="10" fill="#0f172a">Structured Tables &amp; XLOOKUP joins</text>
+<circle cx="287" cy="144.5" r="2.5" fill="#2563eb"/>
+<text x="296" y="148" font-size="10" fill="#0f172a">Dynamic Arrays (FILTER, SORT, UNIQUE)</text>
+<circle cx="287" cy="168.5" r="2.5" fill="#2563eb"/>
+<text x="296" y="172" font-size="10" fill="#0f172a">PivotTables, Slicers &amp; Power Query</text>
+<circle cx="287" cy="192.5" r="2.5" fill="#2563eb"/>
+<text x="296" y="196" font-size="10" fill="#0f172a">What-If Analysis, Goal Seek &amp; Finance</text>
+<circle cx="287" cy="216.5" r="2.5" fill="#2563eb"/>
+<text x="296" y="220" font-size="10" fill="#0f172a">Comfortable up to ~100k–500k rows</text>
+<line x1="284" y1="254" x2="476" y2="254" stroke="#2563eb" stroke-opacity="0.35"/>
+<text x="380.0" y="272" text-anchor="middle" font-size="9.5" font-weight="700" fill="#2563eb">Use for: ops dashboards, planning, BI</text>
+<rect x="528" y="60" width="212" height="224" rx="8" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+<rect x="528" y="60" width="212" height="44" rx="8" fill="#d97706"/>
+<rect x="528" y="90" width="212" height="14" fill="#d97706"/>
+<text x="634.0" y="79" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">STAGE 3: DATABASES</text>
+<text x="634.0" y="95" text-anchor="middle" font-size="10" fill="#f8fafc">SQLite, PostgreSQL &amp; Apps</text>
+<circle cx="541" cy="120.5" r="2.5" fill="#d97706"/>
+<text x="550" y="124" font-size="10" fill="#0f172a">Millions to billions of rows reliably</text>
+<circle cx="541" cy="144.5" r="2.5" fill="#d97706"/>
+<text x="550" y="148" font-size="10" fill="#0f172a">Simultaneous multi-user safe writes</text>
+<circle cx="541" cy="168.5" r="2.5" fill="#d97706"/>
+<text x="550" y="172" font-size="10" fill="#0f172a">Strict data types &amp; foreign keys</text>
+<circle cx="541" cy="192.5" r="2.5" fill="#d97706"/>
+<text x="550" y="196" font-size="10" fill="#0f172a">Audit logs, permissions &amp; backups</text>
+<circle cx="541" cy="216.5" r="2.5" fill="#d97706"/>
+<text x="550" y="220" font-size="10" fill="#0f172a">Feed clean extracts back into Excel!</text>
+<line x1="538" y1="254" x2="730" y2="254" stroke="#d97706" stroke-opacity="0.35"/>
+<text x="634.0" y="272" text-anchor="middle" font-size="9.5" font-weight="700" fill="#d97706">Use for: production systems &amp; teams</text>
+<line x1="234" y1="172" x2="270" y2="172" stroke="#475569" stroke-width="2" marker-end="url(#arr-slate)"/>
+<line x1="488" y1="172" x2="524" y2="172" stroke="#475569" stroke-width="2" marker-end="url(#arr-slate)"/>
+<rect x="20" y="298" width="352" height="34" rx="5" fill="#f8fafc" stroke="#2563eb" stroke-width="1"/>
+<text x="30" y="313" font-size="10" font-weight="700" fill="#2563eb">Graduate from GridBuddy &#8594; Excel/Sheets when:</text>
+<text x="30" y="326" class="sm">You need IF logic, XLOOKUP joins, PivotTables, dates, or &gt;100 rows.</text>
+<rect x="388" y="298" width="352" height="34" rx="5" fill="#f8fafc" stroke="#d97706" stroke-width="1"/>
+<text x="398" y="313" font-size="10" font-weight="700" fill="#d97706">Graduate from Excel &#8594; Database when:</text>
+<text x="398" y="326" class="sm">Multiple people overwrite rows, file lags, or bad types break billing.</text>
+</svg>

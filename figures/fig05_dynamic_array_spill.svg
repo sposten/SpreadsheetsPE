@@ -1,0 +1,155 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="340" viewBox="0 0 760 340" role="img" fill="#0f172a">
+  <defs>
+    <style>
+      text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace; }
+      .title { font-size: 14px; font-weight: 700; fill: #0f172a; }
+      .sub { font-size: 11px; font-weight: 600; fill: #475569; }
+      .lbl { font-size: 11px; font-weight: 600; fill: #0f172a; }
+      .sm { font-size: 10px; fill: #475569; }
+      .cell { font-size: 10.5px; fill: #0f172a; }
+    </style>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb"/>
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#16a34a"/>
+    </marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#d97706"/>
+    </marker>
+    <marker id="arr-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+    </marker>
+
+  </defs>
+  <rect width="760" height="340" fill="#ffffff" rx="8" stroke="#cbd5e1" stroke-width="1"/>
+<text x="20" y="26" class="title">Dynamic Arrays: One Formula in F2 Spills an Entire Live Table</text>
+<text x="20" y="42" class="sm">Modern Excel &amp; Google Sheets let one formula return many rows and columns automatically — as long as the landing zone is empty.</text>
+<rect x="20" y="56" width="405" height="265" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+<text x="34" y="78" font-size="12" font-weight="700" fill="#2563eb">A. Clean Spill Range (F2:I5)</text>
+<rect x="34" y="88" width="377" height="26" rx="4" fill="#ffffff" stroke="#2563eb" stroke-width="1"/>
+<text x="42" y="105" class="mono" font-size="10.2" font-weight="700" fill="#0f172a">F2: =SORT(FILTER(A2:D19, C2:C19="Park"), 4, -1)</text>
+<rect x="34" y="126" width="28" height="22" fill="#e2e8f0" stroke="#cbd5e1"/>
+<text x="48.0" y="141" text-anchor="middle" font-size="10" font-weight="700"></text>
+<rect x="62" y="126" width="86" height="22" fill="#e2e8f0" stroke="#cbd5e1"/>
+<text x="105.0" y="141" text-anchor="middle" font-size="10" font-weight="700">F</text>
+<rect x="148" y="126" width="84" height="22" fill="#e2e8f0" stroke="#cbd5e1"/>
+<text x="190.0" y="141" text-anchor="middle" font-size="10" font-weight="700">G</text>
+<rect x="232" y="126" width="72" height="22" fill="#e2e8f0" stroke="#cbd5e1"/>
+<text x="268.0" y="141" text-anchor="middle" font-size="10" font-weight="700">H</text>
+<rect x="304" y="126" width="106" height="22" fill="#e2e8f0" stroke="#cbd5e1"/>
+<text x="357.0" y="141" text-anchor="middle" font-size="10" font-weight="700">I</text>
+<rect x="34" y="152" width="28" height="26" fill="#e2e8f0" stroke="#cbd5e1"/>
+<text x="48.0" y="169" text-anchor="middle" class="cell" font-size="10" font-weight="700">1</text>
+<rect x="62" y="152" width="86" height="26" fill="#f1f5f9" stroke="#cbd5e1"/>
+<text x="105.0" y="169" text-anchor="middle" class="cell" font-size="10" font-weight="700">OrderID</text>
+<rect x="148" y="152" width="84" height="26" fill="#f1f5f9" stroke="#cbd5e1"/>
+<text x="190.0" y="169" text-anchor="middle" class="cell" font-size="10" font-weight="700">SKU</text>
+<rect x="232" y="152" width="72" height="26" fill="#f1f5f9" stroke="#cbd5e1"/>
+<text x="268.0" y="169" text-anchor="middle" class="cell" font-size="10" font-weight="700">Location</text>
+<rect x="304" y="152" width="106" height="26" fill="#f1f5f9" stroke="#cbd5e1"/>
+<text x="357.0" y="169" text-anchor="middle" class="cell" font-size="10" font-weight="700">Qty (Desc)</text>
+<rect x="34" y="178" width="28" height="26" fill="#e2e8f0" stroke="#cbd5e1"/>
+<text x="48.0" y="195" text-anchor="middle" class="cell" font-size="10" font-weight="400">2</text>
+<rect x="62" y="178" width="86" height="26" fill="#dbeafe" stroke="#cbd5e1"/>
+<text x="105.0" y="195" text-anchor="middle" class="mono" font-size="10" font-weight="700">ORD-1013</text>
+<rect x="148" y="178" width="84" height="26" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="190.0" y="195" text-anchor="middle" class="mono" font-size="10" font-weight="400">LEM-SB</text>
+<rect x="232" y="178" width="72" height="26" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="268.0" y="195" text-anchor="middle" class="mono" font-size="10" font-weight="400">Park</text>
+<rect x="304" y="178" width="106" height="26" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="357.0" y="195" text-anchor="middle" class="mono" font-size="10" font-weight="400">62</text>
+<rect x="34" y="204" width="28" height="26" fill="#e2e8f0" stroke="#cbd5e1"/>
+<text x="48.0" y="221" text-anchor="middle" class="cell" font-size="10" font-weight="400">3</text>
+<rect x="62" y="204" width="86" height="26" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="105.0" y="221" text-anchor="middle" class="mono" font-size="10" font-weight="400">ORD-1007</text>
+<rect x="148" y="204" width="84" height="26" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="190.0" y="221" text-anchor="middle" class="mono" font-size="10" font-weight="400">LEM-CL</text>
+<rect x="232" y="204" width="72" height="26" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="268.0" y="221" text-anchor="middle" class="mono" font-size="10" font-weight="400">Park</text>
+<rect x="304" y="204" width="106" height="26" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="357.0" y="221" text-anchor="middle" class="mono" font-size="10" font-weight="400">55</text>
+<rect x="34" y="230" width="28" height="26" fill="#e2e8f0" stroke="#cbd5e1"/>
+<text x="48.0" y="247" text-anchor="middle" class="cell" font-size="10" font-weight="400">4</text>
+<rect x="62" y="230" width="86" height="26" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="105.0" y="247" text-anchor="middle" class="mono" font-size="10" font-weight="400">ORD-1014</text>
+<rect x="148" y="230" width="84" height="26" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="190.0" y="247" text-anchor="middle" class="mono" font-size="10" font-weight="400">LEM-MN</text>
+<rect x="232" y="230" width="72" height="26" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="268.0" y="247" text-anchor="middle" class="mono" font-size="10" font-weight="400">Park</text>
+<rect x="304" y="230" width="106" height="26" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="357.0" y="247" text-anchor="middle" class="mono" font-size="10" font-weight="400">45</text>
+<rect x="34" y="256" width="28" height="26" fill="#e2e8f0" stroke="#cbd5e1"/>
+<text x="48.0" y="273" text-anchor="middle" class="cell" font-size="10" font-weight="400">5</text>
+<rect x="62" y="256" width="86" height="26" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="105.0" y="273" text-anchor="middle" class="mono" font-size="10" font-weight="400">ORD-1001</text>
+<rect x="148" y="256" width="84" height="26" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="190.0" y="273" text-anchor="middle" class="mono" font-size="10" font-weight="400">LEM-CL</text>
+<rect x="232" y="256" width="72" height="26" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="268.0" y="273" text-anchor="middle" class="mono" font-size="10" font-weight="400">Park</text>
+<rect x="304" y="256" width="106" height="26" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="357.0" y="273" text-anchor="middle" class="mono" font-size="10" font-weight="400">42</text>
+<rect x="62" y="174" width="348" height="104" fill="none" stroke="#2563eb" stroke-width="2.5"/>
+<text x="34" y="298" class="sm">Formula lives ONLY in F2. Cells F3:I5 show grayed-out ghost formulas.</text>
+<text x="34" y="312" class="sm">Reference the whole dynamic result anywhere using <tspan class="mono" font-weight="700" fill="#2563eb">=SUM(I2#)</tspan>.</text>
+<rect x="442" y="56" width="298" height="265" rx="8" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/>
+<text x="456" y="78" font-size="12" font-weight="700" fill="#dc2626">B. What Triggers #SPILL!</text>
+<text x="456" y="96" class="sm">Something is parked in the landing zone (cell G4).</text>
+<rect x="456" y="112" width="24" height="22" fill="#e2e8f0" stroke="#cbd5e1"/>
+<text x="468.0" y="127" text-anchor="middle" font-size="10" font-weight="700"></text>
+<rect x="480" y="112" width="82" height="22" fill="#e2e8f0" stroke="#cbd5e1"/>
+<text x="521.0" y="127" text-anchor="middle" font-size="10" font-weight="700">F</text>
+<rect x="562" y="112" width="82" height="22" fill="#e2e8f0" stroke="#cbd5e1"/>
+<text x="603.0" y="127" text-anchor="middle" font-size="10" font-weight="700">G</text>
+<rect x="644" y="112" width="82" height="22" fill="#e2e8f0" stroke="#cbd5e1"/>
+<text x="685.0" y="127" text-anchor="middle" font-size="10" font-weight="700">H</text>
+<rect x="456" y="138" width="24" height="26" fill="#e2e8f0" stroke="#cbd5e1"/>
+<text x="468.0" y="155" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#0f172a">1</text>
+<rect x="480" y="138" width="82" height="26" fill="#f1f5f9" stroke="#cbd5e1"/>
+<text x="521.0" y="155" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#0f172a">OrderID</text>
+<rect x="562" y="138" width="82" height="26" fill="#f1f5f9" stroke="#cbd5e1"/>
+<text x="603.0" y="155" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#0f172a">SKU</text>
+<rect x="644" y="138" width="82" height="26" fill="#f1f5f9" stroke="#cbd5e1"/>
+<text x="685.0" y="155" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#0f172a">Location</text>
+<rect x="456" y="164" width="24" height="26" fill="#e2e8f0" stroke="#cbd5e1"/>
+<text x="468.0" y="181" text-anchor="middle" class="mono" font-size="10" font-weight="400" fill="#0f172a">2</text>
+<rect x="480" y="164" width="82" height="26" fill="#fee2e2" stroke="#cbd5e1"/>
+<text x="521.0" y="181" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#dc2626">#SPILL!</text>
+<rect x="562" y="164" width="82" height="26" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="603.0" y="181" text-anchor="middle" class="mono" font-size="10" font-weight="400" fill="#0f172a"></text>
+<rect x="644" y="164" width="82" height="26" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="685.0" y="181" text-anchor="middle" class="mono" font-size="10" font-weight="400" fill="#0f172a"></text>
+<rect x="456" y="190" width="24" height="26" fill="#e2e8f0" stroke="#cbd5e1"/>
+<text x="468.0" y="207" text-anchor="middle" class="mono" font-size="10" font-weight="400" fill="#0f172a">3</text>
+<rect x="480" y="190" width="82" height="26" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="521.0" y="207" text-anchor="middle" class="mono" font-size="10" font-weight="400" fill="#0f172a"></text>
+<rect x="562" y="190" width="82" height="26" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="603.0" y="207" text-anchor="middle" class="mono" font-size="10" font-weight="400" fill="#0f172a"></text>
+<rect x="644" y="190" width="82" height="26" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="685.0" y="207" text-anchor="middle" class="mono" font-size="10" font-weight="400" fill="#0f172a"></text>
+<rect x="456" y="216" width="24" height="26" fill="#e2e8f0" stroke="#cbd5e1"/>
+<text x="468.0" y="233" text-anchor="middle" class="mono" font-size="10" font-weight="400" fill="#0f172a">4</text>
+<rect x="480" y="216" width="82" height="26" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="521.0" y="233" text-anchor="middle" class="mono" font-size="10" font-weight="400" fill="#0f172a"></text>
+<rect x="562" y="216" width="82" height="26" fill="#fffbeb" stroke="#cbd5e1"/>
+<text x="603.0" y="233" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#d97706">My Note</text>
+<rect x="644" y="216" width="82" height="26" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="685.0" y="233" text-anchor="middle" class="mono" font-size="10" font-weight="400" fill="#0f172a"></text>
+<rect x="456" y="242" width="24" height="26" fill="#e2e8f0" stroke="#cbd5e1"/>
+<text x="468.0" y="259" text-anchor="middle" class="mono" font-size="10" font-weight="400" fill="#0f172a">5</text>
+<rect x="480" y="242" width="82" height="26" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="521.0" y="259" text-anchor="middle" class="mono" font-size="10" font-weight="400" fill="#0f172a"></text>
+<rect x="562" y="242" width="82" height="26" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="603.0" y="259" text-anchor="middle" class="mono" font-size="10" font-weight="400" fill="#0f172a"></text>
+<rect x="644" y="242" width="82" height="26" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="685.0" y="259" text-anchor="middle" class="mono" font-size="10" font-weight="400" fill="#0f172a"></text>
+<rect x="480" y="160" width="246" height="104" fill="none" stroke="#dc2626" stroke-width="2" stroke-dasharray="5 3"/>
+<rect x="562" y="212" width="82" height="26" fill="none" stroke="#d97706" stroke-width="2.5"/>
+<text x="456" y="280" font-size="10.5" font-weight="700" fill="#dc2626">Fix in 2 seconds:</text>
+<text x="456" y="296" class="sm">1. Click #SPILL! to see the dashed outline.</text>
+<text x="456" y="311" class="sm">2. Delete or move "My Note" in G4.</text>
+</svg>

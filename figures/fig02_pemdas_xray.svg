@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="355" viewBox="0 0 760 355" role="img" fill="#0f172a">
+  <defs>
+    <style>
+      text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace; }
+      .title { font-size: 14px; font-weight: 700; fill: #0f172a; }
+      .sub { font-size: 11px; font-weight: 600; fill: #475569; }
+      .lbl { font-size: 11px; font-weight: 600; fill: #0f172a; }
+      .sm { font-size: 10px; fill: #475569; }
+      .cell { font-size: 10.5px; fill: #0f172a; }
+    </style>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb"/>
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#16a34a"/>
+    </marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#d97706"/>
+    </marker>
+    <marker id="arr-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+    </marker>
+
+  </defs>
+  <rect width="760" height="355" fill="#ffffff" rx="8" stroke="#cbd5e1" stroke-width="1"/>
+<text x="20" y="26" class="title">PEMDAS X-Ray: Why One Pair of Parentheses Changes Everything</text>
+<text x="20" y="42" class="sm">Scenario: 4 movie tickets at $8 each, plus a $3 snack combo for every ticket. Without parentheses, only one person gets snacks!</text>
+<rect x="20" y="56" width="350" height="250" rx="8" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/>
+<text x="195.0" y="80" text-anchor="middle" font-size="12" font-weight="700" fill="#dc2626">Without Parentheses (Bug!)</text>
+<rect x="115" y="90" width="160" height="28" rx="5" fill="#ffffff" stroke="#dc2626" stroke-width="1.2"/>
+<text x="195.0" y="108" text-anchor="middle" class="mono" font-size="13" font-weight="700" fill="#0f172a">=4 * 8 + 3</text>
+<line x1="170" y1="118" x2="148" y2="148" stroke="#dc2626" stroke-width="1.5" marker-end="url(#arr-red)"/>
+<rect x="50" y="150" width="290" height="44" rx="6" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+<text x="62" y="168" font-size="10.5" font-weight="700" fill="#dc2626">Step 1 (M - Multiply first): 4 * 8 = 32</text>
+<text x="62" y="184" class="mono" font-size="11" fill="#475569">Expression becomes: 32 + 3</text>
+<line x1="195.0" y1="194" x2="195.0" y2="220" stroke="#dc2626" stroke-width="1.5" marker-end="url(#arr-red)"/>
+<rect x="50" y="222" width="290" height="44" rx="6" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+<text x="62" y="240" font-size="10.5" font-weight="700" fill="#0f172a">Step 2 (A - Add next): 32 + 3 = 35</text>
+<text x="62" y="256" class="sm">Result: $35 (3 kids left without snacks)</text>
+<text x="195.0" y="290" text-anchor="middle" font-size="13" font-weight="700" fill="#dc2626">Final Answer = 35</text>
+<rect x="390" y="56" width="350" height="250" rx="8" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.5"/>
+<text x="565.0" y="80" text-anchor="middle" font-size="12" font-weight="700" fill="#16a34a">With Parentheses (Correct!)</text>
+<rect x="485" y="90" width="160" height="28" rx="5" fill="#ffffff" stroke="#16a34a" stroke-width="1.2"/>
+<text x="565.0" y="108" text-anchor="middle" class="mono" font-size="13" font-weight="700" fill="#0f172a">=4 * (8 + 3)</text>
+<line x1="595" y1="118" x2="610" y2="148" stroke="#16a34a" stroke-width="1.5" marker-end="url(#arr-green)"/>
+<rect x="420" y="150" width="290" height="44" rx="6" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+<text x="432" y="168" font-size="10.5" font-weight="700" fill="#16a34a">Step 1 (P - Parentheses first): (8 + 3) = 11</text>
+<text x="432" y="184" class="mono" font-size="11" fill="#475569">Expression becomes: 4 * 11</text>
+<line x1="565.0" y1="194" x2="565.0" y2="220" stroke="#16a34a" stroke-width="1.5" marker-end="url(#arr-green)"/>
+<rect x="420" y="222" width="290" height="44" rx="6" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+<text x="432" y="240" font-size="10.5" font-weight="700" fill="#0f172a">Step 2 (M - Multiply next): 4 * 11 = 44</text>
+<text x="432" y="256" class="sm">Result: $44 (all 4 tickets include snacks)</text>
+<text x="565.0" y="290" text-anchor="middle" font-size="13" font-weight="700" fill="#16a34a">Final Answer = 44</text>
+<rect x="20" y="318" width="172" height="24" rx="4" fill="#f8fafc" stroke="#2563eb" stroke-width="1.2"/>
+<text x="28" y="334" font-size="10.5" font-weight="700" fill="#2563eb">P</text>
+<text x="68" y="334" font-size="10" fill="#0f172a">Parentheses ( )</text>
+<line x1="194" y1="330" x2="204" y2="330" stroke="#475569" stroke-width="1.5" marker-end="url(#arr-slate)"/>
+<rect x="209" y="318" width="172" height="24" rx="4" fill="#f8fafc" stroke="#2563eb" stroke-width="1.2"/>
+<text x="217" y="334" font-size="10.5" font-weight="700" fill="#2563eb">E</text>
+<text x="257" y="334" font-size="10" fill="#0f172a">Exponents ^</text>
+<line x1="383" y1="330" x2="393" y2="330" stroke="#475569" stroke-width="1.5" marker-end="url(#arr-slate)"/>
+<rect x="398" y="318" width="172" height="24" rx="4" fill="#f8fafc" stroke="#d97706" stroke-width="1.2"/>
+<text x="406" y="334" font-size="10.5" font-weight="700" fill="#d97706">M / D</text>
+<text x="446" y="334" font-size="10" fill="#0f172a">Multiply &amp; Divide (L to R)</text>
+<line x1="572" y1="330" x2="582" y2="330" stroke="#475569" stroke-width="1.5" marker-end="url(#arr-slate)"/>
+<rect x="587" y="318" width="172" height="24" rx="4" fill="#f8fafc" stroke="#16a34a" stroke-width="1.2"/>
+<text x="595" y="334" font-size="10.5" font-weight="700" fill="#16a34a">A / S</text>
+<text x="635" y="334" font-size="10" fill="#0f172a">Add &amp; Subtract (L to R)</text>
+</svg>
