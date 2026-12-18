@@ -818,7 +818,7 @@ Suppose `G2` holds `=SORT(UNIQUE(tblOrders[Location]))`, spilling down `G2:G4`. 
 
 Panel B of our figure shows the #1 error newcomers hit with Dynamic Arrays: **`#SPILL!`**. Nothing is broken in your formula! `#SPILL!` simply means *"I tried to spill 4 rows by 4 columns starting in `F2`, and somebody parked text or formatting inside cell `G4`."* Click the `#SPILL!` cell to see the dashed landing-zone outline, delete or move whatever is blocking it, and the entire table snaps neatly into place. *(Note: Dynamic array formulas cannot spill inside an Excel Structured Table—put Dynamic Array outputs on a clean dashboard or summary area outside your `Ctrl+T` tables.)*
 
-> **Try It Yourself (4 mins):** On a blank area next to `tblOrders` (say cell `H2`), type `=SORT(UNIQUE(tblOrders[Location]))`. In `I2`, type `=SUMIFS(tblOrders[Qty], tblOrders[Location], H2#)`. Now deliberately type `"Hello"` into cell `I3` to watch `#SPILL!` appear, click `I2` to inspect the dashed outline, then delete `"Hello"` in `I3` and watch the numbers snap right back.
+> **Try It Yourself (4 mins):** Use a table with at least two distinct locations. In an empty area outside `tblOrders`, enter `=SORT(UNIQUE(tblOrders[Location]))` in `H2`. Check that the list reaches at least `H3`. Type `Hello` in `I3` **before** entering `=SUMIFS(tblOrders[Qty], tblOrders[Location], H2#)` in `I2`. Select the `#SPILL!` error in `I2` to inspect the dashed outline. Clear `I3` and check that a quantity appears beside each location. Once the formula spills, only its first cell is editable.
 
 ---
 
